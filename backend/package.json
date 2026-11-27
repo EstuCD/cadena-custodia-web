@@ -1,0 +1,19 @@
+{
+  "name": "cadena-custodia-backend",
+  "version": "1.0.0",
+  "description": "API REST con Swagger para gestión de cadena de custodia de evidencia digital",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "swagger-jsdoc": "^6.2.8",
+    "swagger-ui-express": "^5.0.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9"
+  }
+}
