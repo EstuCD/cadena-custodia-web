@@ -1,0 +1,13 @@
+{
+  "name": "Cadena de Custodia Full-Stack",
+  "portsAttributes": {
+    "4000": {
+      "label": "API REST y Swagger",
+      "visibility": "public"
+    },
+    "5173": {
+      "label": "Front-end React",
+      "onAutoForward": "openBrowser"
+    }
+  }
+}

@@ -16,11 +16,17 @@ const swaggerSpec = swaggerJsdoc({
       version: '1.0.0',
       description: 'Gestión íntegra de evidencias digitales y hashes SHA-256'
     },
-    servers: [{ url: 'http://localhost:4000/api/v1' }]
+    servers: [{ url: '/api/v1' }]
   },
   apis: ['./server.js']
 });
+
 app.use('/api-docs', swaggerUi.serve, swaggerUi.setup(swaggerSpec));
+
+// Redirigir la raíz directamente a la documentación Swagger
+app.get('/', (req, res) => {
+  res.redirect('/api-docs');
+});
 
 // Repositorio en memoria para demostración funcional
 let evidencias = [
